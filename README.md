@@ -370,3 +370,10 @@ Single file C, no dependencies beyond libm.
 ## 📄 许可证
 本项目采用 MIT 协议开源，详见 [LICENSE](LICENSE) 文件。
 项目对你有帮助，欢迎 Star ⭐ 支持！
+
+
+## Platform Notes
+Behaviour can vary between Linux, macOS and Windows.
+Platform-specific bugs should include OS details in reports.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
